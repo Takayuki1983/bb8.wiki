@@ -1,3 +1,7 @@
 Welcome to the bb8 wiki!
 
-https://drive.google.com/file/d/1lCDfkYjnLUHxdXCW7ZgCRXD_qmKtyobS/view?usp=sharing![](https://drive.google.com/file/d/1lCDfkYjnLUHxdXCW7ZgCRXD_qmKtyobS/view?usp=sharing)
+AIカメラを使用し、特定のハンドサインに反応するロボットを制作するために使用したArduinoプログラムです。
+Arduino２台とWindowsマシンを使いました。
+https://drive.google.com/file/d/18wJhY34yCX7XzwLKJYBtFZANcqIqqMxL/view?usp=sharing
+
+
